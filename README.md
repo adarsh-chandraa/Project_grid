@@ -1,1 +1,1 @@
-This is my first webpage using the grid.In this i am using the grid to make the webpage more responsive.I have also used hover to make the web page more interactive and look catchy.
+This is my first webpage using the grid .In this i am using the grid to make the webpage more responsive.I have also used hover to make the web page more interactive and look catchy.
